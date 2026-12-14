@@ -1,5 +1,12 @@
 #define CONFIG_WIRELESS
 
+#define _TEMPER_LH2_Base  &kp ESC
+#define _TEMPER_LH2_Nav   &kp ESC
+#define _TEMPER_LH2_Fn    &kp ESC
+#define _TEMPER_LH2_Num   &kp ESC
+#define _TEMPER_LH2_Sys   &kp ESC
+#define _TEMPER_LH2_Mouse &none
+
 #define _TEMPER_RH0_Base  &kp RET
 #define _TEMPER_RH0_Nav   &kp RET
 #define _TEMPER_RH0_Fn    &kp RET
@@ -10,10 +17,10 @@
 #define ZMK_BASE_LAYER(name, LT, RT, LM, RM, LB, RB, LH, RH)                   \
     ZMK_LAYER(                                                                 \
         name,                                                                  \
-                 LT RT                                                         \
-                 LM RM                                                         \
-                 LB RB                                                         \
-        &kp ESC  LH _TEMPER_RH0_##name RH                                      \
+                                   LT RT                                       \
+                                   LM RM                                       \
+                                   LB RB                                       \
+        _TEMPER_LH2_##name LH _TEMPER_RH0_##name RH                            \
     )
 
 #include "zmk-helpers/key-labels/36.h"
