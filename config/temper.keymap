@@ -5,7 +5,7 @@
 #define _TEMPER_LH2_Fn    &kp ESC
 #define _TEMPER_LH2_Num   &kp ESC
 #define _TEMPER_LH2_Sys   &kp ESC
-#define _TEMPER_LH2_Mouse &none
+#define _TEMPER_LH2_Mouse &to DEF
 
 #define _TEMPER_RH0_Base  &kp RET
 #define _TEMPER_RH0_Nav   &kp RET
